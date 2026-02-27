@@ -1,7 +1,7 @@
 
 # Assembly Line Lean Simulation
 
-This project uses discrete-event simulation to model, analyze, and compare a Printed Circuit Board (PCB) assembly line's performance before and after implementing Lean manufacturing principles. It provides a data-driven case for process improvement, quantifying the impact on lead time, throughput, cost, and quality.
+This project uses discrete-event simulation to model, analyze, and compare a Printed Circuit Board (PCB) assembly line\'s performance before and after implementing Lean manufacturing principles. It provides a data-driven case for process improvement, quantifying the impact on lead time, throughput, cost, and quality.
 
 ## Project Idea
 
@@ -11,7 +11,7 @@ The core idea is to demonstrate the power of simulation in operational decision-
 
 ## The Results: A Transformation Visualized
 
-The simulation revealed transformative improvements across all key metrics. The future state is not just an incremental improvement; it's a leap forward in efficiency and quality.
+The simulation revealed transformative improvements across all key metrics. The future state is not just an incremental improvement; it\'s a leap forward in efficiency and quality.
 
 ### KPI Dashboard
 
@@ -53,7 +53,7 @@ Follow these steps to set up and run the project in a Visual Studio Code environ
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/your-username/Assembly-Line-Lean-Simulation.git
+    git clone https://github.com/Rohit-panda4/Assembly-Line-Lean-Simulation.git
     cd Assembly-Line-Lean-Simulation
     ```
 
@@ -130,7 +130,7 @@ This project concretely demonstrates the Six Sigma principle that rigorous, data
 
 Simulation acts as the bridge between "Analyze" and "Improve," allowing us to test hypotheses without risk. The results provide the confidence needed to implement the changes and move to the **Control** phase, ensuring these remarkable gains are sustained.
 
-> *"Without data, you're just another person with an opinion." - W. Edwards Deming*
+> *"Without data, you\'re just another person with an opinion." - W. Edwards Deming*
 
 ---
 
