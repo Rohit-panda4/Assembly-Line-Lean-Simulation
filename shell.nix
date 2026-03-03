@@ -10,5 +10,8 @@ pkgs.mkShell {
     numpy
     xlsxwriter
     markdown
+    requests
+    scikit-learn
+    imbalanced-learn
   ];
 }
