@@ -1,3 +1,4 @@
+
 # Assembly Line Lean Simulation: A Six Sigma DMAIC Project
 
 This project applies the Six Sigma DMAIC (Define, Measure, Analyze, Improve, Control) methodology to a real-world semiconductor manufacturing dataset. The goal is to analyze sensor data from an assembly line to identify the key factors that lead to wafer defects, and then build a predictive model to improve the defect detection process.
@@ -53,9 +54,22 @@ This project uses the Nix package manager to ensure a reproducible environment.
 
 The analysis generates several key visualizations, saved in `reports/images/`:
 
-*   `improved_confusion_matrix.png`: Shows the performance of the final model in distinguishing between passed and failed wafers.
-*   `key_sensor_analysis.png`: Visualizes the distributions of the most important sensor features, comparing passed and failed wafers.
-*   And other analytical plots.
+### Improved Confusion Matrix
+Shows the performance of the final model in distinguishing between passed and failed wafers.
+![Improved Confusion Matrix](reports/images/improved_confusion_matrix.png)
+
+### Key Sensor Analysis
+Visualizes the distributions of the most important sensor features, comparing passed and failed wafers.
+![Key Sensor Analysis](reports/images/key_sensor_analysis.png)
+
+### Original Confusion Matrix
+![Confusion Matrix](reports/images/confusion_matrix.png)
+
+### Defect Distribution
+![Defect Distribution](reports/images/defect_distribution.png)
+
+### Sensor Distribution Comparison
+![Sensor Distribution Comparison](reports/images/sensor_distribution_comparison.png)
 
 ## License
 
